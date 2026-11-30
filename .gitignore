@@ -21,3 +21,4 @@ flag*.txt
 03-binexp-control-flow/ret2win/vuln_canary
 03-binexp-control-flow/ret2win/payload.bin
 03-binexp-control-flow/format-string-0/format-string-0
+*.swp
