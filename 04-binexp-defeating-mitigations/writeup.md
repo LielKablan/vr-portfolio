@@ -1,6 +1,6 @@
 ### Phase 5: Binary Exploitation II – Defeating Mitigations (ret2libc)
 
-This repository documents my work for Phase 5 of the Cyber Security Researcher track. It covers bypassing modern binary mitigations (NX, ASLR), Return-Oriented Programming (ROP), memory information leaks, stack alignment requirements (`movaps`), `one_gadget` comparisons, and CTF/pwn.college lab writeups.
+This repository documents my work for Phase 5 of the Cyber Security Researcher track. It covers bypassing modern binary mitigations (NX, ASLR), Return-Oriented Programming (ROP), memory information leaks, stack alignment requirements (`movaps`), and `one_gadget` comparisons.
 
 --------------------------------------------------------------------------------
 
